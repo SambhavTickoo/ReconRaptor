@@ -120,5 +120,5 @@ reconraptor/
 
 ## 👤 Author
 
-Made with 🦖 by Sahil Mushtaq
+Made with 🦖 by Sambhav Tickoo
 For educational purposes — scan responsibly.
